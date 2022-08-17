@@ -1,4 +1,4 @@
-# Guía para clonar un repositorio a una computadora.
+
 
 ### Primero Paso:
 
